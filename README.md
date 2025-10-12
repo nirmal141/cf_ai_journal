@@ -1,4 +1,4 @@
-# cf_ai_research_assistant
+# cf_ai_journal
 
 a simple ai journal app built for the cloudflare assignment. clean, minimal, and actually works.
 
@@ -68,5 +68,5 @@ npm run deploy
 
 ---
 
-built with cloudflare workers, durable objects, and workers ai.
+built with cloudflare workers, durable objects, and workers ai. EXCITED TO JOIN CLOUDFLARE
 

@@ -1,4 +1,4 @@
-# AI-Assisted Development Prompts
+# How I used AI to build this application
 
 documentation of how ai (claude) was used to build this project.
 
