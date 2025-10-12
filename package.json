@@ -1,0 +1,20 @@
+{
+  "name": "cf_ai_research_assistant",
+  "version": "1.0.0",
+  "description": "AI-powered journal application on Cloudflare using Agents pattern",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "start": "wrangler dev"
+  },
+  "keywords": ["cloudflare", "ai", "journal", "workers-ai", "agents", "durable-objects"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241127.0",
+    "wrangler": "^3.90.0",
+    "typescript": "^5.7.2"
+  }
+}
+
