@@ -1,4 +1,4 @@
-# cf_ai_journal
+# AI Journal Application built with Cloudflare workers
 
 a simple ai journal app built for the cloudflare assignment. clean, minimal, and actually works.
 
